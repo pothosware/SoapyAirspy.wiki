@@ -12,11 +12,17 @@ The Soapy Airspy project provides a plugin module to use the `Airspy`_ device wi
 
 
 ^^^^^^^^^^^^^^^^^^^^^^^
-work in progress
+Work in progress!
 ^^^^^^^^^^^^^^^^^^^^^^^
 
 SoapyAirspy is a work in progress - use https://github.com/pothosware/SoapyOsmo/wiki
 
+
+^^^^^^^^^^^^^^^^^^^^^^^
+Installers
+^^^^^^^^^^^^^^^^^^^^^^^
+
+Not yet!
 
 ^^^^^^^^^^^^^^^^^^^^^^^
 Dependencies
@@ -28,6 +34,8 @@ Dependencies
 Or install airspy packages on Ubuntu:
 ::
 
+    sudo add-apt-repository -y ppa:myriadrf/drivers
+    sudo apt-get update
     sudo apt-get install airspy libairspy-dev
 
 
@@ -47,3 +55,11 @@ The plugin module will be built and installed into the SoapySDR modules director
     cmake ..
     make
     sudo make install
+
+^^^^^^^^^^^^^^^^^^^^^^^
+Probing Soapy Airspy
+^^^^^^^^^^^^^^^^^^^^^^^
+
+::
+
+  SoapySDRUtil --probe="driver=airspy"
