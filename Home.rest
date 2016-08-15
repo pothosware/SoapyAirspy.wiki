@@ -1,0 +1,49 @@
+==========================================
+Soapy SDR plugin for Airspy
+==========================================
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/SoapyAirspy/images/soapy_sdr_airspy_logo.png
+
+The Soapy Airspy project provides a plugin module to use the `Airspy`_ device within the SoapySDR API and software that supports SoapySDR.
+
+.. _`Airspy`: http://airspy.com/
+
+.. contents:: SoapyAirspy table of contents
+
+
+^^^^^^^^^^^^^^^^^^^^^^^
+work in progress
+^^^^^^^^^^^^^^^^^^^^^^^
+
+SoapyAirspy is a work in progress - use https://github.com/pothosware/SoapyOsmo/wiki
+
+
+^^^^^^^^^^^^^^^^^^^^^^^
+Dependencies
+^^^^^^^^^^^^^^^^^^^^^^^
+
+* Install libairspy - https://github.com/airspy/host/wiki
+* Install SoapySDR: https://github.com/pothosware/SoapySDR/wiki
+
+Or install airspy packages on Ubuntu:
+::
+
+    sudo apt-get install airspy libairspy-dev
+
+
+^^^^^^^^^^^^^^^^^^^^^^^
+Building Soapy Airspy
+^^^^^^^^^^^^^^^^^^^^^^^
+
+The CMake build system will locate SoapySDR development files on your system.
+The plugin module will be built and installed into the SoapySDR modules directories.
+
+::
+
+    git clone https://github.com/pothosware/SoapyAirspy.git
+    cd SoapyAirspy
+    mkdir build
+    cd build
+    cmake ..
+    make
+    sudo make install
