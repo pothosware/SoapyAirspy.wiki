@@ -1,0 +1,1 @@
+SoapyAirspy is a work in progress - use https://github.com/pothosware/SoapyOsmo/wiki
