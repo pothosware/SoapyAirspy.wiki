@@ -10,19 +10,13 @@ The Soapy Airspy project provides a plugin module to use the `Airspy`_ device wi
 
 .. contents:: SoapyAirspy table of contents
 
-
-^^^^^^^^^^^^^^^^^^^^^^^
-Work in progress!
-^^^^^^^^^^^^^^^^^^^^^^^
-
-SoapyAirspy is a work in progress - use https://github.com/pothosware/SoapyOsmo/wiki
-
-
 ^^^^^^^^^^^^^^^^^^^^^^^
 Installers
 ^^^^^^^^^^^^^^^^^^^^^^^
 
-Not yet!
+Pre-built installers for various systems are available through the Pothos SDR environment.
+
+* https://github.com/pothosware/pothos/wiki/Downloads
 
 ^^^^^^^^^^^^^^^^^^^^^^^
 Dependencies
